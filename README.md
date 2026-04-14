@@ -1,5 +1,11 @@
 # act7formulario
 
+## Imagenes
+<img width="824" height="755" alt="image" src="https://github.com/user-attachments/assets/6a54e392-7549-4525-9a75-a0e249add1ee" />
+<img width="820" height="750" alt="image" src="https://github.com/user-attachments/assets/88cba113-36ff-49a0-a7ad-bb9acd405c96" />
+<img width="823" height="753" alt="image" src="https://github.com/user-attachments/assets/39ea13a2-2d63-412c-8dfa-962fef6c672e" />
+
+
 A new Flutter project.
 
 ## Getting Started
